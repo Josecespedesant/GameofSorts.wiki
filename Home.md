@@ -7,7 +7,7 @@
 Antonio Gonzalez Torres
 
 ## Estudiantes:
-Jose Antonio Cespedes
-David Azofeifa
-Daniel Sing
-Manuel Bojorge Araya  2016093626
+* Jose Antonio Cespedes
+* David Azofeifa
+* Daniel Sing
+* Manuel Bojorge Araya  2016093626

@@ -4,7 +4,7 @@
 
 
 ## Profesor
-Antonio Gonzalez Torres
+**Antonio Gonzalez Torres**
 
 ## Estudiantes:
 * Jose Antonio Cespedes

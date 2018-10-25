@@ -7,13 +7,13 @@
 
 # ➔ Plan de iteraciones que muestre un desarrollo incremental
 
-Crear los métodos de ordenamiento necesarios
-Crear los arboles
-Crear una interfaz gráfica 
-Crear al jugador con sus métodos y atributos
-Crear los enemigos
-Hacer que tanto el jugador como los enemigos puedan atacar
-Crear el servidor para implementar los métodos de ordenamiento, arboles y hacer manejo del xml
+1. Crear los métodos de ordenamiento necesarios
+2. Crear los arboles
+3. Crear una interfaz gráfica 
+4. Crear al jugador con sus métodos y atributos
+5. Crear los enemigos
+6. Hacer que tanto el jugador como los enemigos puedan atacar
+7. Crear el servidor para implementar los métodos de ordenamiento, arboles y hacer manejo del xml
 
 
 

@@ -1,1 +1,2 @@
-# .
+## Archivos XML
+Para crearlos primero se instancian Dragones y se van posicionando en un arreglo. Luego se serializa el contenido del arreglo utilizando el metodo "serializarOleada()" de la clase "WaveXML"; este metodo recibe como parámetro un objeto de tipo Document que utiliza para generar un elemento XML que lo represente 

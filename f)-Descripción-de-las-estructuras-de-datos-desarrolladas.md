@@ -1,1 +1,1 @@
-# .
+En la clase WaveXML se emplean arreglos para almacenar instancias de dragones a los cuales se les asignan atributos de acuerdo al indice en el que serán guardados en el arreglo, este indice está dado por un bucle for. Los datos en el xml se almacenan según el orden del arreglo 

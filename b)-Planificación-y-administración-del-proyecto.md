@@ -1,4 +1,4 @@
-# ➔ Lista de features e historias de usuario identificados de la especificación (ver Issues)
+# ➔ Lista de features e historias de usuario identificados de la especificación **_(ver Issues)_**
 
 # ➔ Distribución de historias de usuario por criticalidad y secuencia
 

@@ -26,3 +26,12 @@ Manuel Bojorge Araya
 * Arboles
 * Manejo de xml
 * Parte de la documentación 
+
+Jose Antonio Cespedes Downing
+*
+
+Daniel Sing
+*
+
+David Azofeifa
+*

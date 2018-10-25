@@ -4,3 +4,6 @@ Se crea un archivo; con un DOMSource y un StreamResult como parametros en un met
 
 Para instanciar los dragones a partir de un xml se usan dos metodos, uno que recibe un parámetro de tipo Node del cual se obtienen atributos para instanciar a un solo dragon; en el otro método se instancia cada dragon de acuerdo a los datos del xml y los agrega a un array 
 
+## Algoritmos de ordenamiento
+Son los métodos de ordenamiento comunes adaptados para comparar características como la edad y la velocidad para ordenarlos  
+con base en esos datos.

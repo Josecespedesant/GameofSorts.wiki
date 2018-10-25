@@ -5,7 +5,15 @@
  ![](https://lh3.googleusercontent.com/-rmZJsdoDAM4/W7w3jbSk9iI/AAAAAAAAAYk/LS7xxXmB5D0PJJmOtaVS__ICQLlGqHmigCJoC/w530-h300-n-rw/criticidad%2By%2Bsecuencia%2Bde%2Buso.png)
 
 
-# ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de formaque se vea un desarrollo incremental
+# ➔ Plan de iteraciones que muestre un desarrollo incremental
+
+Crear los métodos de ordenamiento necesarios
+Crear los arboles
+Crear una interfaz gráfica 
+Crear al jugador con sus métodos y atributos
+Crear los enemigos
+Hacer que tanto el jugador como los enemigos puedan atacar
+
 
 
 # ➔ Descomposición de cada user story en tareas.

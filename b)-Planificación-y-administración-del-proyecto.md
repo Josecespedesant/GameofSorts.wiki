@@ -1,4 +1,10 @@
-# ➔ Lista de features e historias de usuario identificados de la especificación **_(ver Issues)_**
+# **_(ver Issues)_**
+###  ➔ Lista de features e historias de usuario identificados de la especificación
+###  ➔ Descomposición de cada user story en tareas.
+###  ➔ Asignación de tareas a cada miembro del equipo.
+
+.
+
 
 # ➔ Distribución de historias de usuario por criticalidad y secuencia
 
@@ -17,21 +23,3 @@
 
 
 
-# ➔ Descomposición de cada user story en tareas.
-
-
-# ➔ Asignación de tareas a cada miembro del equipo.
-Manuel Bojorge Araya
-* Métodos de ordenamiento
-* Arboles
-* Manejo de xml
-* Parte de la documentación 
-
-Jose Antonio Cespedes Downing
-*
-
-Daniel Sing
-*
-
-David Azofeifa
-*

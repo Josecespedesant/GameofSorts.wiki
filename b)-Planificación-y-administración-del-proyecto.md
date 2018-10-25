@@ -13,6 +13,7 @@ Crear una interfaz gráfica
 Crear al jugador con sus métodos y atributos
 Crear los enemigos
 Hacer que tanto el jugador como los enemigos puedan atacar
+Crear el servidor para implementar los métodos de ordenamiento, arboles y hacer manejo del xml
 
 
 
@@ -20,3 +21,8 @@ Hacer que tanto el jugador como los enemigos puedan atacar
 
 
 # ➔ Asignación de tareas a cada miembro del equipo.
+Manuel Bojorge Araya
+* Métodos de ordenamiento
+* Arboles
+* Manejo de xml
+* Parte de la documentación 

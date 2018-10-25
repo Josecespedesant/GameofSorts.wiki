@@ -1,1 +1,1 @@
-![Diagrama de componentes](https://i.imgur.com/qJb9cxH.png)
+![Diagrama de componentes](https://i.imgur.com/AF8ifYq.png)

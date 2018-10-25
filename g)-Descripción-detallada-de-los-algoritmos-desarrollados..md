@@ -7,3 +7,4 @@ Para instanciar los dragones a partir de un xml se usan dos metodos, uno que rec
 ## Algoritmos de ordenamiento
 Son los métodos de ordenamiento comunes adaptados para comparar características como la edad y la velocidad para ordenarlos  
 con base en esos datos.
+

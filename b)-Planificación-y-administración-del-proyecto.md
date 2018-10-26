@@ -8,7 +8,7 @@
 
 # ➔ Distribución de historias de usuario por criticalidad y secuencia
 
- ![](https://lh3.googleusercontent.com/-rmZJsdoDAM4/W7w3jbSk9iI/AAAAAAAAAYk/LS7xxXmB5D0PJJmOtaVS__ICQLlGqHmigCJoC/w530-h300-n-rw/criticidad%2By%2Bsecuencia%2Bde%2Buso.png)
+ ![](https://i.imgur.com/9Zo6KAK.png)
 
 
 # ➔ Plan de iteraciones que muestre un desarrollo incremental

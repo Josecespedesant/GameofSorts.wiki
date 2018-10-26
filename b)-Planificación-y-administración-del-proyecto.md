@@ -14,7 +14,7 @@
 # ➔ Plan de iteraciones que muestre un desarrollo incremental
 
 # Primera Iteración
-	Coincide con Minimal System Span que se visualiza en la distribución de historias de usuario.
+Coincide con Minimal System Span que se visualiza en la distribución de historias de usuario.
 
 # Segunda Iteración
 

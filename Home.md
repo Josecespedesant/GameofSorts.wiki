@@ -8,6 +8,6 @@
 
 ## Estudiantes:
 * Jose Antonio Cespedes Downing 2017080238
-* David Azofeifa
+* David Azofeifa Herrera 2017100036
 * Daniel Sing
 * Manuel Bojorge Araya  2016093626

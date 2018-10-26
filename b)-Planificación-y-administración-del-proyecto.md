@@ -13,13 +13,31 @@
 
 # ➔ Plan de iteraciones que muestre un desarrollo incremental
 
-1. Crear los métodos de ordenamiento necesarios
-2. Crear los arboles
-3. Crear una interfaz gráfica 
-4. Crear al jugador con sus métodos y atributos
-5. Crear los enemigos
-6. Hacer que tanto el jugador como los enemigos puedan atacar
-7. Crear el servidor para implementar los métodos de ordenamiento, arboles y hacer manejo del xml
+Primera Iteración
+	Coincide con Minimal System Span que se visualiza en la distribución de historias de usuario.
+
+Segunda Iteración
+
+Yo como jugador quiero que el juego avance únicamente hacia la derecha como parte de las mecánicas del juego.
+→ Sing
+
+Yo como jugador quiero que cuando se aplique un cambio de alineación se vea de forma animada todo el proceso de ordenamiento y acomodo para visualizarlo.
+→ Sing, Borges, Cespedes, Azofeifa
+
+Yo como jugador quiero visualizar las características de un dragón arbitrario, para informarme sobre sus diferentes atributos.
+→ Sing, Borges, Cespedes, Azofeifa
+
+Yo como jugador quiero que se visualice en todo momento la alineación actual para conocerla.
+→ Sing, Borges, Cespedes
+
+Yo como jugador quiero visualizar un árbol B que representa los dragones de la oleada ordenados por nombre para que esté consciente de cómo se encuentran.
+→ Borge, Azofeifa
+Tercera Iteración
+Yo como administrador del sistema, quiero tener un registro de todos los eventos del programa, para tener conocimiento de su estado actual.
+→Sing, Borges, Cespedes, Azofeifa
+
+Yo como jugador quiero tener un control para jugar.
+→ Azofeifa
 
 
 

@@ -13,10 +13,10 @@
 
 # ➔ Plan de iteraciones que muestre un desarrollo incremental
 
-Primera Iteración
+# Primera Iteración
 	Coincide con Minimal System Span que se visualiza en la distribución de historias de usuario.
 
-Segunda Iteración
+# Segunda Iteración
 
 Yo como jugador quiero que el juego avance únicamente hacia la derecha como parte de las mecánicas del juego.
 → Sing

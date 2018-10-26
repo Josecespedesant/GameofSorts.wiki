@@ -18,3 +18,10 @@ Despliego de los dragones en pantalla.
 *  Viernes 17 de Octubre  >>> Creación de la pantalla de inicio y pantalla final.
 *  Miércoles 24 de Octubre  >>> 
 Disparo de dragones y sus colisiones. 
+
+## David Azofeifa Herrera
+   *  Lunes 8 de Octubre >>> Creación de servlet/servidor con Tomcat
+   *  Miercoles 10 de Octubre >>> Creación de paquete con algoritmos de ordenamiento
+   *  Martes 16 de Octubre >>> Manejo get/post de servlet
+   *  Miercoles 17 de Octubre >>> Lógica para creación de oleadas
+   *  Lunes 22 de Octubre >>> Ordenamiento de oleada con diferentes algoritmos/estructuras

@@ -9,4 +9,12 @@
    *  Jueves 18 de Octubre >>> Se implementan las hitbox de los dragones y las bolas de fuego
    *  Viernes 19 de Octubre >>> Se pasa de ArrayList a Listas Enlazadas para el manejo de los dragones y las bolas de fuego
 
- 
+## Daniel Sing Chamorro
+   *  Miércoles 10 de Octubre >>> Creación de interfaz gráfica
+ *  Viernes 12 de Octubre  >>> 
+Movimiento del jugador, disparo y colisiones. 
+*  Miercoles 15 de Octubre  >>> 
+Despliego de los dragones en pantalla.
+*  Viernes 17 de Octubre  >>> Creación de la pantalla de inicio y pantalla final.
+*  Miércoles 24 de Octubre  >>> 
+Disparo de dragones y sus colisiones. 

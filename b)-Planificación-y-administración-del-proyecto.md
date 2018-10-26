@@ -9,7 +9,7 @@
 # ➔ Distribución de historias de usuario por criticalidad y secuencia
 
  ![](https://i.imgur.com/9Zo6KAK.png)
-
+*Abrir la imagen en una nueva pestaña para verla completa.
 
 # ➔ Plan de iteraciones que muestre un desarrollo incremental
 

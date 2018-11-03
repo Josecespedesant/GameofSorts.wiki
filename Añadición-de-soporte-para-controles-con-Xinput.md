@@ -1,0 +1,7 @@
+Se implementó soporte para controles que se comuniquen con Xinput con la biblioteca Jamepad.
+(fuente: https://github.com/williamahartman/Jamepad)
+Después de investigar sobre diferentes métodos para recibir estados de controles Xinput, se considera que Jamepad es la mejor y más estable de las observadas. Ya que requiere mínimas dependencias ya que útiliza bibliotecas ya contenidas en java, se puede construir con maven/gradle y contiene más funcionalidades en caso de querer constuir un programa más robusto listo para producción.
+
+Xinput permite no estar limitados a un solo tipo de control, debido a que es el estándar de la mayoría de controles utilizados en el sistema operativo windows. Por lo tanto esta simple implementación permite jugar con controles de xbox/ps3/ps4/wiiu/genéricos, etc... mientras utilizen esta comunicación.
+
+Para tener soporte paralelo de teclado y control, se crearon dos métodos que se iteran continuamente. Uno analiza si existe un control conectado a al dispositivo (ya sea por medio de USB o bluetooth). De existir toma su estado como referencia para actualizar el estado del juego, de no existir se salta completamente el resto del método. El otro recibe entradas del teclado.
